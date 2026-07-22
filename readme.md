@@ -1,13 +1,17 @@
 
-# U-Net: Semantic segmentation
+# UNet3+: Semantic segmentation
 
 ![Demonstration](imgs/demon.gif)
 
-Customized implementation of the [U-Net](https://arxiv.org/abs/1505.04597) in PyTorch.
+Customized implementation of the [UNet3+](https://arxiv.org/abs/2004.08790) in PyTorch.
 
 ## Pretrained model
 
 The model will be available soon. If you need the model urgently, please contact me at indiaye102@protonmail.com.
+
+## Questions
+
+If you have any questions, please open an issue.
 
 ## Quick start
 
@@ -81,19 +85,3 @@ optional arguments:
                         Scale factor for the input images
 ```
 You can specify which model file to use with `--model MODEL.pth`.
-
-## Weights & Biases
-
-The training progress can be visualized in real-time using [Weights & Biases](https://wandb.ai/).  Loss curves, validation curves, weights and gradient histograms, as well as predicted masks are logged to the platform.
-
-When launching a training, a link will be printed in the console. Click on it to go to your dashboard. If you have an existing W&B account, you can link it
- by setting the `WANDB_API_KEY` environment variable. If not, it will create an anonymous run which is automatically deleted after 7 days.
-
-
-## Pretrained model from original author
-A [pretrained model](https://github.com/milesial/Pytorch-UNet/releases/tag/v3.0) is available for the Carvana dataset. It can also be loaded from torch.hub:
-
-```python
-net = torch.hub.load('milesial/Pytorch-UNet', 'unet_carvana', pretrained=True, scale=0.5)
-```
-Available scales are 0.5 and 1.0.
