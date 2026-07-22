@@ -30,8 +30,8 @@ The final output integrates predictions from all levels.
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-from unet.unet3plus.layers import unetConv2
-from unet.unet3plus.init_weights import init_weights
+from unet3plus.layers import unetConv2
+from unet3plus.init_weights import init_weights
 import numpy as np
 
 

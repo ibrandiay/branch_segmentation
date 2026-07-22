@@ -1,6 +1,4 @@
 """
-All RIGHTS RESERVED MAF AGROBOTICS, INC.
-
 Full assembly of the parts to form the complete network
 
 @author: Ibra Ndiaye

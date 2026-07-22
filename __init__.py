@@ -5,7 +5,7 @@ Ibra Ndiaye
 """
 
 from .unet_model import Unet
-from unet.utils import process
+from utils import process
 from .unet3plus.model import Unet3Plus
 from .unet3plus.iouloss import Iou
 from .unet3plus.msssim_loss import *

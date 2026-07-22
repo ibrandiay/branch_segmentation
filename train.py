@@ -175,7 +175,7 @@ if __name__ == '__main__':
     net = UNet(n_channels=n_channels, n_classes=n_classes, bilinear=True)
 
     if torch.cuda.device_count() > 1:
-        print("Utilisons", torch.cuda.device_count(), "GPU !")
+        print("Using", torch.cuda.device_count(), "GPU !")
         net = torch.nn.DataParallel(net, device_ids=[0, 1])
 
     logging.info(f'Network:\n'

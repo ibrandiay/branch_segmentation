@@ -1,6 +1,6 @@
 import torch
 import torch.nn as nn
-from unet.unet3plus.init_weights import init_weights
+from unet3plus.init_weights import init_weights
 
 
 class UnetConv2d(nn.Module):

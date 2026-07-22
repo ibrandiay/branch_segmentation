@@ -1,7 +1,5 @@
 # -*- coding: utf-8 -*-
 """
-ALL RIGHTS RESERVED, MAF AGROBOTICS, INC.
-
 U-Net 3+ architecture
 paper: https://arxiv.org/abs/1807.10159
 
@@ -9,8 +7,8 @@ paper: https://arxiv.org/abs/1807.10159
 """
 import torch
 import torch.nn as nn
-from unet.unet3plus.layers import UnetConv2d
-from unet.unet3plus.init_weights import init_weights
+from unet3plus.layers import UnetConv2d
+from unet3plus.init_weights import init_weights
 '''
     UNet 3+
 '''

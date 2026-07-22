@@ -1,16 +1,18 @@
 
 # U-Net: Semantic segmentation
 
-![input and output for a random image in the test dataset](image.png)
-
+![Demonstration](imgs/demon.gif)
 
 Customized implementation of the [U-Net](https://arxiv.org/abs/1505.04597) in PyTorch.
 
+## Pretrained model
+
+The model will be available soon. If you need the model urgently, please contact me at indiaye102@protonmail.com.
 
 ## Quick start
 
+3.Install dependencies
 
-3. Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
@@ -42,7 +44,6 @@ optional arguments:
 By default, the `scale` is 0.5, so if you wish to obtain better results (but use more memory), set it to 1.
 
 Automatic mixed precision is also available with the `--amp` flag. [Mixed precision](https://arxiv.org/abs/1710.03740) allows the model to use less memory and to be faster on recent GPUs by using FP16 arithmetic. Enabling AMP is recommended.
-
 
 ### Prediction
 
@@ -89,7 +90,7 @@ When launching a training, a link will be printed in the console. Click on it to
  by setting the `WANDB_API_KEY` environment variable. If not, it will create an anonymous run which is automatically deleted after 7 days.
 
 
-## Pretrained model
+## Pretrained model from original author
 A [pretrained model](https://github.com/milesial/Pytorch-UNet/releases/tag/v3.0) is available for the Carvana dataset. It can also be loaded from torch.hub:
 
 ```python

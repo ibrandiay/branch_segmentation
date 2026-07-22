@@ -1,7 +1,4 @@
 """
-Copyright (c) MAF AGROBOTICS, Inc. and its affiliates. All Rights Reserved
-
-
 
 All the hyperparameters used in the unet module
 

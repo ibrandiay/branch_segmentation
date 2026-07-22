@@ -6,8 +6,8 @@ import torch
 import torch.nn.functional as F
 from PIL import Image
 from torchvision import transforms
-from unet.utils.data_loading import BasicDataset
-from unet.unet3plus.model import Unet3Plus
+from utils.data_loading import BasicDataset
+from unet3plus.model import Unet3Plus
 import cv2
 
 

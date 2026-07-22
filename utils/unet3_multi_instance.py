@@ -1,6 +1,4 @@
 """
-Copyright (c) Maf Agrobotics , Inc. all rights reserved.
-
 one instance unet3 model for multi weights in inference
 @author: Ibra Ndiaye
 @date: 08/12/2023

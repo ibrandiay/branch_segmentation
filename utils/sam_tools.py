@@ -1,3 +1,8 @@
+"""
+SAM tools
+@Author: Ibra Ndiaye
+@date: 08/12/2023
+"""
 import cv2
 import numpy as np
 import torch

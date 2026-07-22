@@ -1,6 +1,4 @@
 """
-	ALL RIGHTS RESERVED, MAF AGROBOTICS, INC.
-
 All the functions used to process the data[ krita, images, masks, ora, ]
 
 @author: ibra Ndiaye

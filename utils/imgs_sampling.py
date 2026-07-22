@@ -1,6 +1,4 @@
 """
-Copyright (c) MAF AGROBOTICS, Inc. and its affiliates. All Rights Reserved
-
 Sampling images for inference
 
 @author: Ibra Ndiaye
